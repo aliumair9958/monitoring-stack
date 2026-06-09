@@ -74,7 +74,7 @@ Then open Grafana at `http://YOUR_IP:3000` → login `admin/admin` → import da
 ## 📸 Dashboards
 
 ### Node Exporter — System Metrics
-![Node Exporter](screenshots/node-exporter.png)
+![Node Exporter](screenshots/nodeexporter.png)
 
 ### Flask App — HTTP Request Metrics
 ![Flask Metrics](screenshots/flask-metrics.png)
